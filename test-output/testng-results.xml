@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-18T18:44:22 IST" name="Default suite" finished-at="2026-11-18T18:44:52 IST" duration-ms="29624">
+    <groups>
+    </groups>
+    <test started-at="2026-11-18T18:44:22 IST" name="Default test" finished-at="2026-11-18T18:44:52 IST" duration-ms="29624">
+      <class name="testdetails.Facebooktest">
+        <test-method is-config="true" signature="preprocessor()[pri:0, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:22 IST" name="preprocessor" finished-at="2026-11-18T18:44:33 IST" duration-ms="10621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preprocessor -->
+        <test-method is-config="true" signature="urlsetup()[pri:0, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:33 IST" name="urlsetup" finished-at="2026-11-18T18:44:36 IST" duration-ms="2863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlsetup -->
+        <test-method signature="loginfacebook()[pri:1, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:36 IST" name="loginfacebook" finished-at="2026-11-18T18:44:42 IST" duration-ms="6649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginfacebook -->
+        <test-method is-config="true" signature="urlsetup()[pri:0, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:42 IST" name="urlsetup" finished-at="2026-11-18T18:44:43 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlsetup -->
+        <test-method signature="forgotpassord()[pri:2, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:43 IST" name="forgotpassord" finished-at="2026-11-18T18:44:48 IST" duration-ms="5384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotpassord -->
+        <test-method is-config="true" signature="urlsetup()[pri:0, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:48 IST" name="urlsetup" finished-at="2026-11-18T18:44:49 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlsetup -->
+        <test-method signature="createacount()[pri:3, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:49 IST" name="createacount" finished-at="2026-11-18T18:44:51 IST" duration-ms="1837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createacount -->
+        <test-method is-config="true" signature="postprocessor()[pri:0, instance:testdetails.Facebooktest@3d285d7e]" started-at="2026-11-18T18:44:51 IST" name="postprocessor" finished-at="2026-11-18T18:44:52 IST" duration-ms="734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postprocessor -->
+      </class> <!-- testdetails.Facebooktest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
