@@ -29,6 +29,7 @@ public class FacebookEnvDetails {
 	    public void urlsetup() {
 	    	driver.get(url);
 	    }
+}
 
 	    @AfterClass
 	    public void postprocessor() throws InterruptedException {
